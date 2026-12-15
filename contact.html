@@ -53,7 +53,7 @@
   <div class="wrap contact-grid">
     <aside class="contact-card reveal">
       <h2 style="font-size:2rem">Get in touch</h2>
-      <p class="lead">Email us any time, or send the form and we'll reply as soon as possible.</p>
+      <p class="lead">Email us any time, send the form and we'll reply by email, or use the chat button at the bottom of the page if you'd like us to text or call you.</p>
       <p><strong>Email</strong><br><a href="mailto:admin@themoraorganization.com">admin@themoraorganization.com</a></p>
       <p><strong>Service area</strong><br>Homeowners across the state of Florida</p>
       <p style="margin:0"><strong>Helpful to have ready</strong><br>Your insurance company, policy number, date of the damage, photos, and any letters you've received.</p>
@@ -67,10 +67,7 @@
         <div class="field"><label for="name">Full name</label><input id="name" name="name" autocomplete="name" required></div>
         <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required></div>
       </div>
-      <div class="field-row">
-        <div class="field"><label for="phone">Phone (optional)</label><input id="phone" name="phone" type="tel" autocomplete="tel"></div>
-        <div class="field"><label for="city">City in Florida</label><input id="city" name="city" autocomplete="address-level2"></div>
-      </div>
+      <div class="field"><label for="city">City in Florida</label><input id="city" name="city" autocomplete="address-level2"></div>
       <div class="field-row">
         <div class="field"><label for="damage">Type of damage</label>
           <select id="damage" name="damage_type" required>
@@ -99,7 +96,7 @@
       </div>
       <div>
         <h4>Company</h4>
-        <ul><li><a href="/">Home</a></li><li><a href="/about.html">About</a></li><li><a href="/services.html">Services</a></li><li><a href="/contact.html">Contact</a></li></ul>
+        <ul><li><a href="/">Home</a></li><li><a href="/about.html">About</a></li><li><a href="/services.html">Services</a></li><li><a href="/contact.html">Contact</a></li><li><a href="/privacy.html">Privacy Policy</a></li><li><a href="/terms.html">Terms &amp; SMS Terms</a></li></ul>
       </div>
       <div>
         <h4>Claim help</h4>
@@ -119,5 +116,6 @@ document.getElementById('year').textContent=new Date().getFullYear();
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}}),{threshold:0,rootMargin:'0px 0px -6% 0px'});
 document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
 </script>
+<script src="https://widgets.leadconnectorhq.com/loader.js" data-resources-url="https://widgets.leadconnectorhq.com/chat-widget/loader.js" data-widget-id="6b216c18bb6b412c8b280cae"></script>
 </body>
 </html>
